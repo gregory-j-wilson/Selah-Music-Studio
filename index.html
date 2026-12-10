@@ -132,6 +132,14 @@
 
     <div class="lower">
 
+      <div class="home-contact">
+        <p class="home-contact-intro">Contact Greg Wilson regarding music lessons, recording/producing music, and live concerts/worship services</p>
+        <span class="home-contact-name">Greg Wilson</span>
+        <span class="home-contact-role">Instructor, Producer, Performer</span>
+        <a class="home-contact-link" href="tel:3167719721">316-771-9721</a>
+        <a class="home-contact-link" href="mailto:greg@selahstudioks.com">greg@selahstudioks.com</a>
+      </div>
+
       <div class="intro">
 
          <div class="gregpic-div"><img class="gregpiano-pic" src="gregpiano.jpg"></div>
@@ -165,6 +173,9 @@
 
         <h2 style="color:#310d02; font-weight: 900;">What's New at the Studio?</h2>
         <hr style="border-color:#310d02;"><br>
+
+        <button type="button" class="concerts-button" id="openConcerts">Greg's Latest Concerts</button>
+        <br><br>
 
        
   
@@ -384,10 +395,99 @@
   </div>
 
 
+<div class="concerts-modal" id="concertsModal" role="dialog" aria-modal="true" aria-labelledby="concertsTitle" hidden>
+  <div class="concerts-modal-box">
+    <button type="button" class="concerts-close" id="closeConcerts" aria-label="Close">&times;</button>
+    <h2 id="concertsTitle">Greg's Latest Concerts</h2>
+
+    <div class="concert">
+      <h3>Grasslands Estates - Wichita, KS</h3>
+      <p class="concert-details">Christmas Dinner/Party<br>
+        December 9th, 4:30 - 6:00 pm<br>
+        <a href="https://www.google.com/maps/search/?api=1&query=Grasslands+Estates+10665+W+13th+St+N+Wichita+KS+67212" target="_blank">10665 W 13th St N, Wichita, KS 67212</a></p>
+
+      <div class="concert-slider">
+        <div class="concert-slides">
+          <img src="grasslands-2026-1.jpg" alt="Grand piano with a lit-up Snoopy beside the Christmas tree at Grasslands Estates">
+          <img src="grasslands-2026-2.jpg" alt="Residents at the Christmas dinner in the Grasslands Estates dining room">
+          <img src="grasslands-2026-3.jpg" alt="Snoopy in a Santa hat on the piano, looking out over the dining room">
+          <img src="grasslands-2026-4.jpg" alt="Christmas train set and Merry Christmas sign on a red table">
+          <img src="grasslands-2026-5.jpg" alt="Giraffe and Snoopy in Santa hats on the piano">
+        </div>
+        <button type="button" class="concert-prev" aria-label="Previous photo">&#8249;</button>
+        <button type="button" class="concert-next" aria-label="Next photo">&#8250;</button>
+        <div class="concert-dots"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <button id="backToTop" title="Back to top">↑</button>
 
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+<script>
+  (function () {
+    var modal = document.getElementById('concertsModal');
+    var openBtn = document.getElementById('openConcerts');
+    var closeBtn = document.getElementById('closeConcerts');
+
+    function openModal() {
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    }
+
+    function closeModal() {
+      modal.hidden = true;
+      document.body.style.overflow = '';
+      openBtn.focus();
+    }
+
+    openBtn.addEventListener('click', openModal);
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (modal.hidden) return;
+      if (e.key === 'Escape') closeModal();
+    });
+
+    document.querySelectorAll('.concert-slider').forEach(function (slider) {
+      var slides = slider.querySelectorAll('.concert-slides img');
+      var dotsBox = slider.querySelector('.concert-dots');
+      var current = 0;
+      var dots = [];
+
+      function show(i) {
+        current = (i + slides.length) % slides.length;
+        slides.forEach(function (img, n) { img.classList.toggle('active', n === current); });
+        dots.forEach(function (dot, n) { dot.classList.toggle('active', n === current); });
+      }
+
+      slides.forEach(function (img, n) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.setAttribute('aria-label', 'Photo ' + (n + 1));
+        dot.addEventListener('click', function () { show(n); });
+        dotsBox.appendChild(dot);
+        dots.push(dot);
+      });
+
+      slider.querySelector('.concert-prev').addEventListener('click', function () { show(current - 1); });
+      slider.querySelector('.concert-next').addEventListener('click', function () { show(current + 1); });
+      document.addEventListener('keydown', function (e) {
+        if (modal.hidden) return;
+        if (e.key === 'ArrowLeft') show(current - 1);
+        if (e.key === 'ArrowRight') show(current + 1);
+      });
+
+      show(0);
+    });
+  })();
 </script>
 
 
