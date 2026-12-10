@@ -2175,24 +2175,35 @@ span.phone-des {
   line-height: 1.4em;
 }
 
-/* Latest concerts button and modal */
+/* What's New buttons and modals */
 
-.concerts-button {
-  padding: 12px 18px;
-  background: #627a0d;
+.news-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.news-button {
+  width: 100%;
+  max-width: 480px;
+  padding: 14px 18px;
+  background: #275408;
   color: #ffe8bc;
-  border: none;
-  border-radius: 5px;
+  border: 4px solid #ffd8a1;
+  border-radius: 10px;
+  box-shadow: 0 0 0 2px #275408;
   font-family: Century-Gothic-Bold;
   font-size: 18px;
   cursor: pointer;
 }
 
-.concerts-button:hover {
-  background: #275408;
+.news-button:hover {
+  background: #1d3f06;
 }
 
-.concerts-modal {
+.news-modal {
   position: fixed;
   inset: 0;
   z-index: 3000;
@@ -2204,11 +2215,11 @@ span.phone-des {
   box-sizing: border-box;
 }
 
-.concerts-modal[hidden] {
+.news-modal[hidden] {
   display: none;
 }
 
-.concerts-modal-box {
+.news-modal-box {
   position: relative;
   background: #ffd8a1;
   border-top: 10px solid #627a0d;
@@ -2223,12 +2234,12 @@ span.phone-des {
   color: #310d02;
 }
 
-.concerts-modal-box h2 {
+.news-modal-box h2 {
   color: #310d02;
   padding: 0 40px 10px 0;
 }
 
-.concerts-modal-box h3 {
+.news-modal-box h3 {
   font-family: Century-Gothic-Bold;
   color: #A43809;
   margin: 10px 0 5px;
@@ -2255,7 +2266,7 @@ span.phone-des {
   font-weight: bold;
 }
 
-.concerts-close {
+.news-modal-close {
   position: absolute;
   top: 10px;
   right: 15px;
@@ -2335,4 +2346,13 @@ span.phone-des {
 
 .concert-dots button.active {
   background: #ffd8a1;
+}
+
+.recital-pic {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  margin: 10px auto 15px;
+  border-radius: 20px;
+  border: 3px solid #310d02;
 }
