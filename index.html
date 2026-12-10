@@ -169,24 +169,22 @@
       </div>
 
 
-      <div style="border-radius: 15px; background: rgb(255, 236, 128); padding: 15px; margin: 15px 15px;">
+      <div style="border-radius: 15px; background: #f7e4b5; padding: 15px; margin: 15px 15px;">
 
         <h2 style="color:#310d02; font-weight: 900;">What's New at the Studio?</h2>
         <hr style="border-color:#310d02;"><br>
 
-        <button type="button" class="concerts-button" id="openConcerts">Greg's Latest Concerts</button>
-        <br><br>
+        <div class="news-buttons">
+          <button type="button" class="news-button" data-modal="concertsModal">Tap to See Greg's Latest Concerts</button>
+          <button type="button" class="news-button" data-modal="recitalModal">Tap for Most Recent Recital from the Students</button>
+        </div>
 
        
   
         <div style="display: flex; max-width: 100%;">
           <div style="font-size: 18px; font-family: 'EB Garamond', serif; max-width: 100%;">
-            <div style="float: right; text-align: center; padding: 30px; width: 350px; max-width: 100%;" class="float latest-float">
-              <img src="spring-recital-2026.png" style="border-radius: 20px; border: 3px solid #310d02; width: 280px; margin: 0px; margin-top: 0px; max-width: 95%;">
-            </div>
-
-          <p>We had a nice smaller recital this Spring with just the one family with a handful of kids all taking lessons from Greg on various instruments.  Greg also played and sang a few songs.</p>
           <p>Greg is taking limited students these days, as the Lord leads, to allow him to pursue some other various things including music ministry at his church.</p>
+          <div style="clear: both;"></div>
           <br>
           <a style="color:#310d02; font-weight: bold;" href="tel:3167719721">Tap Here to Call Greg - 316-771-9721</a>
           <br><br>
@@ -395,9 +393,9 @@
   </div>
 
 
-<div class="concerts-modal" id="concertsModal" role="dialog" aria-modal="true" aria-labelledby="concertsTitle" hidden>
-  <div class="concerts-modal-box">
-    <button type="button" class="concerts-close" id="closeConcerts" aria-label="Close">&times;</button>
+<div class="news-modal" id="concertsModal" role="dialog" aria-modal="true" aria-labelledby="concertsTitle" hidden>
+  <div class="news-modal-box">
+    <button type="button" class="news-modal-close" aria-label="Close">&times;</button>
     <h2 id="concertsTitle">Greg's Latest Concerts</h2>
 
     <div class="concert">
@@ -422,6 +420,19 @@
   </div>
 </div>
 
+<div class="news-modal" id="recitalModal" role="dialog" aria-modal="true" aria-labelledby="recitalTitle" hidden>
+  <div class="news-modal-box">
+    <button type="button" class="news-modal-close" aria-label="Close">&times;</button>
+    <h2 id="recitalTitle">Most Recent Recital from the Students</h2>
+
+    <div class="concert">
+      <h3>Spring 2026 Recital</h3>
+      <img class="recital-pic" src="spring-recital-2026.png" alt="Spring 2026 Recital, Selah Music Studio">
+      <p class="concert-details">We had a nice smaller recital this Spring with just the one family with a handful of kids all taking lessons from Greg on various instruments.  Greg also played and sang a few songs.</p>
+    </div>
+  </div>
+</div>
+
 <button id="backToTop" title="Back to top">↑</button>
 
 <script>
@@ -430,33 +441,39 @@
 
 <script>
   (function () {
-    var modal = document.getElementById('concertsModal');
-    var openBtn = document.getElementById('openConcerts');
-    var closeBtn = document.getElementById('closeConcerts');
+    var lastOpener = null;
 
-    function openModal() {
+    function openModal(modal, opener) {
+      lastOpener = opener;
       modal.hidden = false;
       document.body.style.overflow = 'hidden';
-      closeBtn.focus();
+      modal.querySelector('.news-modal-close').focus();
     }
 
-    function closeModal() {
+    function closeModal(modal) {
       modal.hidden = true;
       document.body.style.overflow = '';
-      openBtn.focus();
+      if (lastOpener) lastOpener.focus();
     }
 
-    openBtn.addEventListener('click', openModal);
-    closeBtn.addEventListener('click', closeModal);
-    modal.addEventListener('click', function (e) {
-      if (e.target === modal) closeModal();
+    document.querySelectorAll('[data-modal]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        openModal(document.getElementById(btn.getAttribute('data-modal')), btn);
+      });
     });
-    document.addEventListener('keydown', function (e) {
-      if (modal.hidden) return;
-      if (e.key === 'Escape') closeModal();
+
+    document.querySelectorAll('.news-modal').forEach(function (modal) {
+      modal.querySelector('.news-modal-close').addEventListener('click', function () { closeModal(modal); });
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeModal(modal);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (!modal.hidden && e.key === 'Escape') closeModal(modal);
+      });
     });
 
     document.querySelectorAll('.concert-slider').forEach(function (slider) {
+      var modal = slider.closest('.news-modal');
       var slides = slider.querySelectorAll('.concert-slides img');
       var dotsBox = slider.querySelector('.concert-dots');
       var current = 0;
