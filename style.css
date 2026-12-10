@@ -2121,3 +2121,218 @@ span.phone-des {
   }
 
 }
+
+
+/* Homepage contact block under the hero slider */
+
+.home-contact {
+  background-color: #ffd8a1;
+  border-top: 8px solid #627a0d;
+  border-radius: 15px 15px 0 0;
+  margin-top: 15px;
+  padding: 20px;
+  text-align: center;
+  font-family: 'EB Garamond', serif;
+  color: #310d02;
+}
+
+.home-contact-intro {
+  font-size: 20px;
+  line-height: 1.3em;
+  margin-bottom: 15px;
+}
+
+.home-contact-intro::first-letter {
+  float: none;
+  font-size: inherit;
+  color: inherit;
+  padding: 0;
+  background: none;
+  margin: 0;
+  border-radius: 0;
+}
+
+.home-contact-name {
+  display: block;
+  font-family: Century-Gothic-Bold;
+  font-size: 24px;
+}
+
+.home-contact-role {
+  display: block;
+  color: #275408;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.home-contact-link {
+  display: block;
+  color: #A43809;
+  font-weight: bold;
+  font-size: 20px;
+  text-decoration: none;
+  line-height: 1.4em;
+}
+
+/* Latest concerts button and modal */
+
+.concerts-button {
+  padding: 12px 18px;
+  background: #627a0d;
+  color: #ffe8bc;
+  border: none;
+  border-radius: 5px;
+  font-family: Century-Gothic-Bold;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.concerts-button:hover {
+  background: #275408;
+}
+
+.concerts-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  background: rgba(23, 7, 4, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.concerts-modal[hidden] {
+  display: none;
+}
+
+.concerts-modal-box {
+  position: relative;
+  background: #ffd8a1;
+  border-top: 10px solid #627a0d;
+  border-radius: 15px;
+  width: 700px;
+  max-width: 100%;
+  max-height: 100%;
+  overflow-y: auto;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: 'EB Garamond', serif;
+  color: #310d02;
+}
+
+.concerts-modal-box h2 {
+  color: #310d02;
+  padding: 0 40px 10px 0;
+}
+
+.concerts-modal-box h3 {
+  font-family: Century-Gothic-Bold;
+  color: #A43809;
+  margin: 10px 0 5px;
+}
+
+.concert-details {
+  font-size: 18px;
+  line-height: 1.3em;
+  margin-bottom: 15px;
+}
+
+.concert-details::first-letter {
+  float: none;
+  font-size: inherit;
+  color: inherit;
+  padding: 0;
+  background: none;
+  margin: 0;
+  border-radius: 0;
+}
+
+.concert-details a {
+  color: #310d02;
+  font-weight: bold;
+}
+
+.concerts-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 36px;
+  line-height: 1;
+  color: #310d02;
+  cursor: pointer;
+}
+
+.concert-slider {
+  position: relative;
+  background: #170704;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.concert-slides {
+  height: 450px;
+  max-height: 60vh;
+}
+
+.concert-slides img {
+  display: none;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.concert-slides img.active {
+  display: block;
+}
+
+.concert-prev,
+.concert-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 216, 161, 0.85);
+  color: #310d02;
+  font-size: 32px;
+  line-height: 40px;
+  cursor: pointer;
+}
+
+.concert-prev {
+  left: 10px;
+}
+
+.concert-next {
+  right: 10px;
+}
+
+.concert-dots {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+.concert-dots button {
+  width: 12px;
+  height: 12px;
+  margin: 0 4px;
+  padding: 0;
+  border: 2px solid #ffd8a1;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.concert-dots button.active {
+  background: #ffd8a1;
+}
