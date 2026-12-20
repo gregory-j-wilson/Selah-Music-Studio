@@ -1835,3 +1835,10 @@ span.bold {
   color: #310d02;
   font-weight: bold;
 }
+
+.creative h2.location {
+  font-family: Century-Gothic-Bold;
+  font-size: 36px;
+  line-height: 1.2em;
+  margin-bottom: 25px;
+}
