@@ -2389,32 +2389,87 @@ span.phone-des {
   height: auto;
 }
 
-/* Tighter spacing so all 8 menu items fit on one row */
+/* Desktop/tablet: menu in two rows of four, so no item wraps onto two lines */
 
 @media (min-width: 640px) {
-  header .main-nav li {
-    padding-left: 5px;
-    padding-right: 5px;
+  header .main-nav {
+    flex-wrap: wrap;
   }
 
-  header .main-nav li a {
-    font-size: 15px;
+  header .main-nav > li,
+  header .main-nav > .dropdown {
+    flex: 0 0 25%;
+    box-sizing: border-box;
+    padding: 0 5px;
+    margin: 0;
+    text-align: center;
+  }
+
+  header .main-nav > li,
+  header .main-nav > .dropdown > li {
+    padding-top: 9px;
+    padding-bottom: 9px;
+  }
+
+  header .main-nav > .dropdown {
+    align-items: center;
+    background-color: #280a01;
+  }
+
+  header .main-nav > .dropdown > li {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  header .main-nav > li > a,
+  header .main-nav > .dropdown > li > a {
+    white-space: nowrap;
+  }
+
+  /* Dropdowns slide down on top of the page content below the menu */
+
+  header .main-nav > .dropdown {
+    position: relative;
+  }
+
+  header .main-nav .instruments,
+  header .main-nav .creating-options,
+  header .main-nav .performances-options {
+    position: absolute;
+    top: 100%;
+    left: 5px;
+    right: 5px;
+    width: auto;
+    z-index: 5;
+    height: auto;
+    max-height: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+    border: 0 solid #280a01;
+    border-radius: 0 0 15px 15px;
+    transition: max-height 0.3s ease, border-width 0.3s ease;
+  }
+
+  header .main-nav .instruments.open,
+  header .main-nav .creating-options.open,
+  header .main-nav .performances-options.open {
+    height: auto;
+    max-height: 400px;
+    border-width: 0 4px 4px;
   }
 }
 
-@media (min-width: 640px) and (max-width: 760px) {
-  header .main-nav li {
-    padding-left: 3px;
-    padding-right: 3px;
-  }
+/* Push page content down so the two-row menu doesn't cover it */
 
-  header .main-nav li a {
-    font-size: 13px;
+@media (min-width: 640px) {
+  div.body {
+    top: 214px;
   }
+}
 
-  header .main-nav .creating-options,
-  header .main-nav .performances-options {
-    width: 100px;
+@media (min-width: 831px) {
+  div.body {
+    top: 227px;
   }
 }
 
