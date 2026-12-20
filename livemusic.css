@@ -1973,7 +1973,7 @@ h3 {
 
 .live-hero {
   background-color: #f3dcb4;
-  background-image: linear-gradient(rgba(255, 240, 214, 0.72), rgba(255, 240, 214, 0.72)), url('wood-orangish-2000-width.jpg');
+  background-image: url('wood-light-cream.jpg');
   background-size: cover;
   background-position: center;
   padding: 50px 25px 40px;
