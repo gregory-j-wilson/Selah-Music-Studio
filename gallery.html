@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+
+
+<html>
+
+
+
+<head>
+
+  <title>Photo Gallery - Selah Music Studio</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" type="text/css" href="style.css">
+
+  <link rel="stylesheet" type="text/css" href="gallery.css">
+
+
+
+  <link href="https://fonts.googleapis.com/css?family=EB+Garamond" rel="stylesheet">
+
+  <link rel="icon" href="s-icon.png">
+
+
+
+
+
+</head>
+
+
+
+<body>
+
+  <div class="wrapper">
+
+    <div class="header-wrapper">
+
+      <header>
+
+        <h1><img class="logo-title" src="harp-logo-title-vector.png" alt="Selah Creative Services"></h1>
+
+        <a class="burger"><img claurger-pic" src="burger.png"></a>
+
+        <div class="main-nav-bg">
+
+          <ul class="main-nav">
+
+            <li><a href="index" style="color: #ffca70;">Home</a></li>
+
+        <div class="dropdown">
+
+            <li><a class="learning">Learning</a></li>
+
+                <ul class="instruments">
+
+                  <li><a href="traditionalpiano">Piano</a></li>
+
+                  <li><a href="guitar">Guitar</a></li>
+
+                  <li><a href="violin">Violin</a></li>
+
+                  <li class="bottom-of-nav"><a href="percussion">Percussion</a></li>
+
+                </ul>
+
+        </div>
+
+        <div class="dropdown">
+
+            <li><a class="creating">Creating</a></li>
+
+                <ul class="creating-options">
+
+                  <li><a href="composing">Composing</a></li>
+
+                  <li><a href="songwriting">Songwriting</a></li>
+
+                  <li class="bottom-of-nav"><a href="creativepiano">Piano Improvisation</a></li>
+
+                </ul>
+
+        </div>
+
+            <li><a href="recording">Recording</a></li>
+            <div class="dropdown">
+                <li><a class="performing">Performances</a></li>
+                    <ul class="performances-options">
+                      <li><a href="livemusic">Greg's Concerts</a></li>
+                      <li class="bottom-of-nav"><a href="recitals">Recitals</a></li>
+                    </ul>
+            </div>
+            <li><a href="gallery">Photo Gallery</a></li>
+
+            <li><a href="addservices" style="color: #627a0d;">Additional Services</a></li>
+
+            <li class="bottom-of-nav"><a href="contact" style="color: #ffca70;">Contact Greg</a></li>
+
+          </ul>
+
+
+
+        </div>
+
+      </header>
+
+    </div>
+
+    <div class="body">
+
+
+
+      <div class="creative" style="border-radius: 40px 40px 0 0;">
+
+      <h2 class="location">Photo Gallery</h2>
+
+      <div class="gallery-pills" role="group" aria-label="Filter photos">
+        <button type="button" class="gallery-pill active" data-filter="all">All</button>
+        <button type="button" class="gallery-pill" data-filter="concerts">Concerts</button>
+        <button type="button" class="gallery-pill" data-filter="students">Students</button>
+        <button type="button" class="gallery-pill" data-filter="recording">Recording</button>
+      </div>
+
+      <div class="gallery-grid">
+
+        <figure class="gallery-item" data-category="students">
+          <button type="button" class="gallery-thumb" data-modal="galleryLightbox"><img src="gallery-student-trumpet.jpg" alt="Trumpet student playing the Imperial March"></button>
+          <figcaption>Trumpet student working on the Imperial March</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="concerts">
+          <button type="button" class="gallery-thumb" data-modal="galleryLightbox"><img src="grasslands-2026-3.jpg" alt="Snoopy in a Santa hat on the piano, looking out over the Grasslands Estates dining room"></button>
+          <figcaption>Christmas Dinner/Party concert at Grasslands Estates, Wichita, KS - December 2026</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="concerts">
+          <button type="button" class="gallery-thumb" data-modal="galleryLightbox"><img src="grasslands-2026-1.jpg" alt="Grand piano with a lit-up Snoopy beside the Christmas tree at Grasslands Estates"></button>
+          <figcaption>Ready to play at Grasslands Estates - December 2026</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="recording">
+          <button type="button" class="gallery-thumb" data-modal="galleryLightbox"><img src="gallery-recording-studio.jpg" alt="Keyboard, microphones and audio interface in Greg's home studio"></button>
+          <figcaption>Greg's home recording studio</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="students">
+          <button type="button" class="gallery-thumb" data-modal="galleryLightbox"><img src="gallery-student-piano.jpg" alt="Greg with a young piano student waving at the keyboard"></button>
+          <figcaption>Greg with one of his young piano students</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-category="recording">
+          <button type="button" class="gallery-thumb" data-modal="galleryLightbox"><img src="gallery-recording-violin.jpg" alt="Violin and bow resting on the keyboard in front of a hymnal"></button>
+          <figcaption>Violin and keys in the home studio</figcaption>
+        </figure>
+
+      </div>
+
+      </div>
+
+
+      <footer>
+
+        <div class="flex">
+
+        <div class="column-1">
+
+          <a class="footer-phone" href="tel:+1-316-771-9721">(316) 771-9721</a><br>
+
+          <a class="footer-email" href="mailto: greg@selahstudioks.com">greg@selahstudioks.com</a><br>
+
+          <span class="copyright">&copy; <span id="year"></span> Selah Music Studio</span>
+
+
+
+        </div>
+
+        <div class="column">
+
+        <span class="address">
+
+          <span class="bold">Selah Music Studio</span><br>
+
+          512 N Saint Paul St<br>
+
+          Wichita, KS 67203</span>
+
+        </div>
+
+        <div class="column">
+
+          <a href="https://www.facebook.com/selahmusicstudio/" target="_blank"><img class="fb" src="facebooklogo.png"></a>
+
+        </div>
+
+        </div>
+
+      </footer>
+
+      <br>
+      <span class="site-credit">Website design and development by Greg Wilson at <a href="https://selahcreate.com" target="_blank">Selah Create</a>.</span>
+      <br>
+      <span class="site-credit">Selah Music Studio is a sub-business of Selah Creative Services, LLC - registered and in good standing in the state of Kansas with business ID 10016648.</span>
+      <br>
+
+<button id="backToTop" title="Back to top">↑</button>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+
+
+
+            <script>
+                let hasScrolled = false;
+                let scrollTimer;
+
+                window.addEventListener('scroll', () => {
+                if (!hasScrolled) {
+                    hasScrolled = true;
+                    setTimeout(() => {
+                    if (window.scrollY > 100) {
+                        document.getElementById('backToTop').classList.add('show');
+                        document.getElementById('backToTop').classList.remove('hide');
+                    }
+                    }, 1000);
+                }
+
+                clearTimeout(scrollTimer);
+                scrollTimer = setTimeout(() => {
+                    if (window.scrollY > 100) {
+                    document.getElementById('backToTop').classList.add('show');
+                    document.getElementById('backToTop').classList.remove('hide');
+                    } else {
+                    document.getElementById('backToTop').classList.remove('show');
+                    document.getElementById('backToTop').classList.add('hide');
+                    }
+                }, 100);
+                });
+
+                document.getElementById('backToTop').addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            </script>
+
+
+
+    </div>
+
+
+
+
+
+  </div>
+
+<div class="news-modal" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Photo" hidden>
+  <div class="news-modal-box gallery-lightbox-box">
+    <button type="button" class="news-modal-close" aria-label="Close">&times;</button>
+    <img class="gallery-lightbox-img" src="" alt="">
+    <p class="gallery-lightbox-caption"></p>
+  </div>
+</div>
+
+<script src="news-modal.js"></script>
+<script src="gallery.js"></script>
+
+  <script src="resize-wrapper.js"></script>
+  <script src="remove-wrapper.js"></script>
+
+</body>
+
+
+
+
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+<script src="menu.js"></script>
+
+<script src="menu2.js"></script>
+
+<script src="menu3.js"></script>
+
+<script src="menu4.js"></script>
+
+
+
+
+
+<script src="http://code.jquery.com/jquery-latest.min.js"></script>
+
+
+
+
+
+
+
+<script src="expand-collapse.js"></script>
+
+<script src="expand-collapse-2.js"></script>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+
+
+
+
+</html>
+

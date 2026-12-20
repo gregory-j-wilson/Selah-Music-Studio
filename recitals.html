@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+
+
+<html>
+
+
+
+<head>
+
+  <title>Recitals - Selah Music Studio</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" type="text/css" href="style.css">
+
+  <link rel="stylesheet" type="text/css" href="recitals.css">
+
+
+
+  <link href="https://fonts.googleapis.com/css?family=EB+Garamond" rel="stylesheet">
+
+  <link rel="icon" href="s-icon.png">
+
+
+
+
+
+</head>
+
+
+
+<body>
+
+  <div class="wrapper">
+
+    <div class="header-wrapper">
+
+      <header>
+
+        <h1><img class="logo-title" src="harp-logo-title-vector.png" alt="Selah Creative Services"></h1>
+
+        <a class="burger"><img claurger-pic" src="burger.png"></a>
+
+        <div class="main-nav-bg">
+
+          <ul class="main-nav">
+
+            <li><a href="index" style="color: #ffca70;">Home</a></li>
+
+        <div class="dropdown">
+
+            <li><a class="learning">Learning</a></li>
+
+                <ul class="instruments">
+
+                  <li><a href="traditionalpiano">Piano</a></li>
+
+                  <li><a href="guitar">Guitar</a></li>
+
+                  <li><a href="violin">Violin</a></li>
+
+                  <li class="bottom-of-nav"><a href="percussion">Percussion</a></li>
+
+                </ul>
+
+        </div>
+
+        <div class="dropdown">
+
+            <li><a class="creating">Creating</a></li>
+
+                <ul class="creating-options">
+
+                  <li><a href="composing">Composing</a></li>
+
+                  <li><a href="songwriting">Songwriting</a></li>
+
+                  <li class="bottom-of-nav"><a href="creativepiano">Piano Improvisation</a></li>
+
+                </ul>
+
+        </div>
+
+            <li><a href="recording">Recording</a></li>
+            <div class="dropdown">
+                <li><a class="performing">Performances</a></li>
+                    <ul class="performances-options">
+                      <li><a href="livemusic">Greg's Concerts</a></li>
+                      <li class="bottom-of-nav"><a href="recitals">Recitals</a></li>
+                    </ul>
+            </div>
+            <li><a href="gallery">Photo Gallery</a></li>
+
+            <li><a href="addservices" style="color: #627a0d;">Additional Services</a></li>
+
+            <li class="bottom-of-nav"><a href="contact" style="color: #ffca70;">Contact Greg</a></li>
+
+          </ul>
+
+
+
+        </div>
+
+      </header>
+
+    </div>
+
+    <div class="body">
+
+
+
+      <div class="creative" style="border-radius: 40px 40px 0 0;">
+
+      <h2 class="location">Student Recitals</h2>
+
+      <div class="recital-feature">
+        <h3>Most Recent Recital: Spring 2026</h3>
+        <img class="recital-pic" src="spring-recital-2026.png" alt="Spring 2026 Recital, Selah Music Studio">
+        <p>We had a nice smaller recital this Spring with just the one family with a handful of kids all taking lessons from Greg on various instruments.  Greg also played and sang a few songs.</p>
+      </div>
+
+      <p class="recital-cta">Interested in lessons and the next recital? Call or text Greg at <a href="tel:3167719721">316-771-9721</a>.</p>
+
+      </div>
+
+
+      <footer>
+
+        <div class="flex">
+
+        <div class="column-1">
+
+          <a class="footer-phone" href="tel:+1-316-771-9721">(316) 771-9721</a><br>
+
+          <a class="footer-email" href="mailto: greg@selahstudioks.com">greg@selahstudioks.com</a><br>
+
+          <span class="copyright">&copy; <span id="year"></span> Selah Music Studio</span>
+
+
+
+        </div>
+
+        <div class="column">
+
+        <span class="address">
+
+          <span class="bold">Selah Music Studio</span><br>
+
+          512 N Saint Paul St<br>
+
+          Wichita, KS 67203</span>
+
+        </div>
+
+        <div class="column">
+
+          <a href="https://www.facebook.com/selahmusicstudio/" target="_blank"><img class="fb" src="facebooklogo.png"></a>
+
+        </div>
+
+        </div>
+
+      </footer>
+
+      <br>
+      <span class="site-credit">Website design and development by Greg Wilson at <a href="https://selahcreate.com" target="_blank">Selah Create</a>.</span>
+      <br>
+      <span class="site-credit">Selah Music Studio is a sub-business of Selah Creative Services, LLC - registered and in good standing in the state of Kansas with business ID 10016648.</span>
+      <br>
+
+<button id="backToTop" title="Back to top">↑</button>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+
+
+            <script>
+                let hasScrolled = false;
+                let scrollTimer;
+
+                window.addEventListener('scroll', () => {
+                if (!hasScrolled) {
+                    hasScrolled = true;
+                    setTimeout(() => {
+                    if (window.scrollY > 100) {
+                        document.getElementById('backToTop').classList.add('show');
+                        document.getElementById('backToTop').classList.remove('hide');
+                    }
+                    }, 1000);
+                }
+
+                clearTimeout(scrollTimer);
+                scrollTimer = setTimeout(() => {
+                    if (window.scrollY > 100) {
+                    document.getElementById('backToTop').classList.add('show');
+                    document.getElementById('backToTop').classList.remove('hide');
+                    } else {
+                    document.getElementById('backToTop').classList.remove('show');
+                    document.getElementById('backToTop').classList.add('hide');
+                    }
+                }, 100);
+                });
+
+                document.getElementById('backToTop').addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            </script>
+
+
+
+    </div>
+
+
+
+
+
+  </div>
+
+  <script src="resize-wrapper.js"></script>
+  <script src="remove-wrapper.js"></script>
+
+</body>
+
+
+
+
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+<script src="menu.js"></script>
+
+<script src="menu2.js"></script>
+
+<script src="menu3.js"></script>
+
+<script src="menu4.js"></script>
+
+
+
+
+
+<script src="http://code.jquery.com/jquery-latest.min.js"></script>
+
+
+
+
+
+
+
+<script src="expand-collapse.js"></script>
+
+<script src="expand-collapse-2.js"></script>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+
+
+
+
+</html>
+
