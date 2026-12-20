@@ -2029,11 +2029,27 @@ h3 {
   font-weight: normal;
 }
 
-.ministry-box .pic {
+.ministry-video {
+  margin: 15px 0 5px;
+}
+
+.ministry-video iframe {
+  display: block;
   width: 100%;
-  height: 280px;
-  object-fit: cover;
+  aspect-ratio: 16 / 9;
+  height: auto;
   border-radius: 8px;
+}
+
+.ministry-video-title {
+  display: block;
+  padding-top: 8px;
+  font-family: 'EB Garamond', serif;
+  font-size: 18px;
+  font-style: italic;
+  font-weight: bold;
+  color: #e54d0b;
+  text-align: center;
 }
 
 .ministry-link {
