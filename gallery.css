@@ -1912,3 +1912,12 @@ span.bold {
   border: 0;
   background-color: #627a0d;
 }
+
+/* Gallery header is 5px taller because of the rule above */
+@media (min-width: 640px) {
+  div.body { top: 219px; }
+}
+
+@media (min-width: 831px) {
+  div.body { top: 232px; }
+}
