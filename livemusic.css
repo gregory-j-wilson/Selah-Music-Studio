@@ -1967,3 +1967,77 @@ h3 {
   }
 
 }
+
+
+/* Hero ------------------------------------------*/
+
+.live-hero {
+  background-color: #f3dcb4;
+  background-image: linear-gradient(rgba(255, 240, 214, 0.72), rgba(255, 240, 214, 0.72)), url('wood-orangish-2000-width.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 50px 25px 40px;
+  text-align: center;
+}
+
+.live-hero h2 {
+  font-family: Century-Gothic-Bold;
+  font-size: 44px;
+  line-height: 1.15em;
+  color: #275408;
+  margin: 0 0 25px;
+  padding: 0;
+}
+
+@media (max-width: 500px) {
+  .live-hero {
+    padding: 35px 15px 30px;
+  }
+
+  .live-hero h2 {
+    font-size: 32px;
+  }
+}
+
+/* Worship ministry box ---------------------------*/
+
+.ministry-box {
+  clear: both;
+  margin: 10px 0 30px;
+  padding: 20px;
+  background-color: #ffe8bc;
+  border: 3px solid #275408;
+  border-radius: 15px;
+  overflow: hidden;
+  font-weight: normal;
+}
+
+.ministry-box h3 {
+  margin-top: 0;
+}
+
+.ministry-box p {
+  font-weight: normal;
+}
+
+.ministry-box .pic {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.ministry-link {
+  clear: both;
+  display: block;
+  max-width: 420px;
+  margin: 10px auto 0;
+  padding: 16px 20px;
+  background: #275408;
+  color: #ffe8bc;
+  border-radius: 25px;
+  text-align: center;
+  text-decoration: none;
+  font-family: Century-Gothic-Bold;
+  font-size: 18px;
+}
