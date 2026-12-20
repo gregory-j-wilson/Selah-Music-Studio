@@ -26,6 +26,10 @@
     <div class="livemusic" style="padding-left: 25px; padding-right: 25px;">
       <h2 class="location" style="padding-top: 30px;">Greg Wilson's Live Music, Concerts & Worship Sessions</h2>
 
+      <div class="news-buttons" style="margin-top: 15px;">
+        <button type="button" class="news-button" data-modal="concertsModal">Tap to See Greg's Latest Concerts</button>
+      </div>
+
       <h3>>> Senior Living Centers</h3>
       <div class="imgcaption">
         <img class="pic" src="1-15-17 The Regent 008.jpg" width="100%"><br>
@@ -145,6 +149,37 @@
       });
     </script>
   </div>
+
+<!-- Keep this concerts modal in sync with the one in index.html. -->
+<div class="news-modal" id="concertsModal" role="dialog" aria-modal="true" aria-labelledby="concertsTitle" hidden>
+  <div class="news-modal-box">
+    <button type="button" class="news-modal-close" aria-label="Close">&times;</button>
+    <h2 id="concertsTitle">Greg's Latest Concerts</h2>
+
+    <!-- Each concert: copy this .concert block (newest first) and always include the year in the date. -->
+    <div class="concert">
+      <h3>Grasslands Estates - Wichita, KS</h3>
+      <p class="concert-details">Christmas Dinner/Party<br>
+        December 9th, 2026, 4:30 - 6:00 pm<br>
+        <a href="https://www.google.com/maps/search/?api=1&query=Grasslands+Estates+10665+W+13th+St+N+Wichita+KS+67212" target="_blank">10665 W 13th St N, Wichita, KS 67212</a></p>
+
+      <div class="concert-slider">
+        <div class="concert-slides">
+          <img src="grasslands-2026-1.jpg" alt="Grand piano with a lit-up Snoopy beside the Christmas tree at Grasslands Estates">
+          <img src="grasslands-2026-2.jpg" alt="Residents at the Christmas dinner in the Grasslands Estates dining room">
+          <img src="grasslands-2026-3.jpg" alt="Snoopy in a Santa hat on the piano, looking out over the dining room">
+          <img src="grasslands-2026-4.jpg" alt="Christmas train set and Merry Christmas sign on a red table">
+          <img src="grasslands-2026-5.jpg" alt="Giraffe and Snoopy in Santa hats on the piano">
+        </div>
+        <button type="button" class="concert-prev" aria-label="Previous photo">&#8249;</button>
+        <button type="button" class="concert-next" aria-label="Next photo">&#8250;</button>
+        <div class="concert-dots"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="news-modal.js"></script>
 </body>
 
 <script src="fader.js"></script>
