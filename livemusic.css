@@ -1990,17 +1990,26 @@ h3 {
   padding: 0;
 }
 
-/* The fixed header overlaps the top of .body at these widths,
-   so pad the hero's top instead of adding a margin (keeps it flush) */
+/* livemusic-flush.js sets .body's top to the bottom of the fixed header,
+   so the content sits flush under the menu on every device */
 @media (max-width: 830px) {
-  .live-hero {
-    padding-top: 110px;
+  div.body {
+    width: 100%;
+    box-sizing: border-box;
+    border-left: 0;
+    border-right: 0;
+  }
+}
+
+@media (min-width: 831px) {
+  div.body {
+    width: 745px;
   }
 }
 
 @media (max-width: 500px) {
   .live-hero {
-    padding: 85px 20px 35px;
+    padding: 35px 20px 35px;
   }
 
   .live-hero h2 {
