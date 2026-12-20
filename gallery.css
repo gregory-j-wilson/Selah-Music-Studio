@@ -1903,3 +1903,12 @@ span.bold {
     grid-template-columns: 1fr;
   }
 }
+
+/* 5px rule along the bottom of the fixed header, so it stays while scrolling */
+.header-rule {
+  display: block;
+  height: 5px;
+  margin: 0;
+  border: 0;
+  background-color: #627a0d;
+}
