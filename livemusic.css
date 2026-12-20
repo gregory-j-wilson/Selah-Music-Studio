@@ -2010,9 +2010,14 @@ h3 {
 
 /* Worship ministry box ---------------------------*/
 
+/* Space below the ministry box, inside the orange section */
+.livemusic {
+  padding-bottom: 35px;
+}
+
 .ministry-box {
   clear: both;
-  margin: 10px 0 30px;
+  margin: 10px 0 0;
   padding: 20px;
   background-color: #ffe8bc;
   border: 3px solid #275408;
