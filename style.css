@@ -2534,3 +2534,22 @@ header h1 .logo-link:focus-visible .logo-hover {
     font-size: 16px;
   }
 }
+
+/* Phones: keep the fixed header (and the opened menu) above the page content,
+   and make the hamburger respond to taps immediately */
+@media (max-width: 639px) {
+  div.header-wrapper {
+    width: 100%;
+    z-index: 2000;
+  }
+
+  div.header-wrapper header {
+    z-index: 2001;
+  }
+
+  header a.burger {
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
