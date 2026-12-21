@@ -2478,3 +2478,59 @@ span.phone-des {
     width: 100%;
   }
 }
+
+/* Logo links to the homepage; hovering shows "Go to Homepage" over a gradient */
+
+header h1 .logo-link {
+  display: block;
+  position: relative;
+  width: 40%;
+  padding: 20px;
+  margin: 0 auto;
+  text-decoration: none;
+}
+
+header h1 .logo-link .logo-title {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  float: none;
+}
+
+header h1 .logo-hover {
+  position: absolute;
+  inset: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  border-radius: 14px;
+  background: linear-gradient(to bottom, rgba(40, 10, 1, 0.45), rgba(40, 10, 1, 0.9));
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+  color: #ffd8a1;
+  font-family: Century-Gothic-Bold, Century-Gothic, sans-serif;
+  font-size: 24px;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+
+header h1 .logo-link:hover .logo-hover,
+header h1 .logo-link:focus-visible .logo-hover {
+  opacity: 1;
+}
+
+@media (max-width: 639px) {
+  header h1 .logo-link {
+    float: left;
+    margin: 0;
+  }
+
+  header h1 .logo-hover {
+    font-size: 16px;
+  }
+}
