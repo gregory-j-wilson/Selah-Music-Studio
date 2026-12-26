@@ -26,7 +26,7 @@
     <div class="live-hero">
       <h2>Greg Wilson's Concerts &amp; Background Music</h2>
       <div class="news-buttons">
-        <button type="button" class="news-button" data-modal="concertsModal">Tap to See Greg's Latest Concert</button>
+        <button type="button" class="news-button" data-modal="concertsModal">Tap to See Greg's Latest Concerts</button>
       </div>
     </div>
 
@@ -154,12 +154,13 @@
   </div>
 
 <!-- Keep this concerts modal in sync with the one in index.html. -->
-<div class="news-modal" id="concertsModal" role="dialog" aria-modal="true" aria-labelledby="concertsTitle" hidden>
+<div class="news-modal" id="concertsModal" data-per-page="3" role="dialog" aria-modal="true" aria-labelledby="concertsTitle" hidden>
   <div class="news-modal-box">
     <button type="button" class="news-modal-close" aria-label="Close">&times;</button>
-    <h2 id="concertsTitle">Greg's Latest Concert</h2>
+    <h2 id="concertsTitle">Greg's Latest Concerts</h2>
 
-    <!-- Each concert: copy this .concert block (newest first) and always include the year in the date. -->
+    <!-- Each concert: copy this .concert block (newest first) and always include the year in the date.
+         3 concerts show per page; pages and Newer/Older buttons appear automatically after that. -->
     <div class="concert">
       <h3>Greater Grounds Coffee &amp; Co - Wichita, KS</h3>
       <p class="concert-details">Post-Christmas Piano Tunes &amp; Singing<br>

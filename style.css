@@ -2555,8 +2555,42 @@ header h1 .logo-link:focus-visible .logo-hover {
 }
 
 /* Space and a divider between concerts in the concerts modal */
-.news-modal .concert + .concert {
+.news-modal .concert:not([hidden]) ~ .concert:not([hidden]) {
   margin-top: 30px;
   padding-top: 20px;
   border-top: 2px solid #c9a36a;
+}
+
+/* Concert pages (Newer / 1 2 3 / Older) at the bottom of the concerts modal */
+.concert-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 2px solid #c9a36a;
+}
+
+.concert-pagination button {
+  min-width: 40px;
+  padding: 8px 12px;
+  border: 2px solid #275408;
+  border-radius: 20px;
+  background-color: #fff4e0;
+  color: #275408;
+  font-family: Century-Gothic-Bold, Century-Gothic, sans-serif;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.concert-pagination button.active {
+  background-color: #275408;
+  color: #ffd8a1;
+}
+
+.concert-pagination button:disabled {
+  opacity: 0.4;
+  cursor: default;
 }
