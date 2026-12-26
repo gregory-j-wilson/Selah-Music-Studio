@@ -2553,3 +2553,10 @@ header h1 .logo-link:focus-visible .logo-hover {
     -webkit-tap-highlight-color: transparent;
   }
 }
+
+/* Space and a divider between concerts in the concerts modal */
+.news-modal .concert + .concert {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 2px solid #c9a36a;
+}
